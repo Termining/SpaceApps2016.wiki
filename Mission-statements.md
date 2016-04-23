@@ -1,5 +1,5 @@
 Our goal is to design an autonomous distributed asteroid mining system that utilizes swarm robotic miners called "termites" to extract materials and manipulate asteroids.<br>
-Such a system mainly addresses the needs of orbital construction allowing to use raw materials and manufacturing in orbit.
+Such a system mainly addresses the needs of orbital construction allowing to use raw materials and manufacturing in orbit.<P>
 The system comprises of two major elements:
 
 1. The scouting cluster responsible for detecting and analysing asteroids provides all the decision making information necessary for the efficient deployment of the mining missions.
