@@ -1,4 +1,7 @@
 # Welcome to the SpaceApps2016 wiki!
+
+ETHERPAD - https://v.etherpad.org/p/Phovos
+
 ### Sources
 [Asterank - Asteroid database with 600K objects](http://www.asterank.com/)<br>
 [Asteroid deflection](http://news.discovery.com/space/asteroids-meteors-meteorites/top-10-asteroid-deflection-130130.htm)<br>
