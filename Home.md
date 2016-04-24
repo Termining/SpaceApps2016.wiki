@@ -18,3 +18,4 @@ ETHERPAD - https://v.etherpad.org/p/Phovos
 [Asteroids approaching Earth](https://en.wikipedia.org/wiki/List_of_asteroid_close_approaches_to_Earth)<br>
 [Plasma Drill](http://www.zaptec.com/zapspace/#astroide)<br>
 [Asteroid candidates for catching](http://www.space.com/22764-nasa-asteroid-capture-mission-candidates.html)<br>
+[Mining Asteroids and Comets - Colonies in the Sky](http://www.scienceclarified.com/scitech/Comets-and-Asteroids/How-Humans-Will-Mine-Asteroids-and-Comets.html)<br>
