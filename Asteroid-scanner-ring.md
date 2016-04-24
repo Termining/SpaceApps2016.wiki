@@ -1,1 +1,0 @@
-Asteroid scanner ring formation
