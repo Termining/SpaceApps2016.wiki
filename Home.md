@@ -14,3 +14,4 @@ ETHERPAD - https://v.etherpad.org/p/Phovos
 [Water Asteroid Mining](http://www.space.com/30582-asteroid-mining-water-propulsion.html)<br>
 [General Asteroid Mining Very Useful Information](http://www.permanent.com/asteroid-mining.html)<br>
 [Zero gravity matters](http://www.sciencealert.com/watch-wtf-is-going-on-with-this-object-spinning-in-zero-gravity)<br>
+[Gravity assist](http://www.space.com/22764-nasa-asteroid-capture-mission-candidates.html)<br>
