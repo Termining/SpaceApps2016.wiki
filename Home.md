@@ -15,4 +15,5 @@ ETHERPAD - https://v.etherpad.org/p/Phovos
 [Zero gravity matters](http://www.sciencealert.com/watch-wtf-is-going-on-with-this-object-spinning-in-zero-gravity)<br>
 [Gravity assist](http://www.space.com/22764-nasa-asteroid-capture-mission-candidates.html)<br>
 [Asteroid porosity pdf](http://irtfweb.ifa.hawaii.edu/~sjb/CD07/talks/Consolmagno_slides.pdf)<br>
-[Asteroids approaching Earth](https://en.wikipedia.org/wiki/List_of_asteroid_close_approaches_to_Earth)
+[Asteroids approaching Earth](https://en.wikipedia.org/wiki/List_of_asteroid_close_approaches_to_Earth)<br>
+[Plasma Drill](http://www.zaptec.com/zapspace/#astroide)<br>
