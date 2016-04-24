@@ -9,3 +9,4 @@ ETHERPAD - https://v.etherpad.org/p/Phovos
 [Nice video with facts and numbers on near-eath asteroid mining](https://www.youtube.com/watch?v=dVzR0kzklRE)<br>
 [Asteroid Mining of Water](http://www.space.com/30582-asteroid-mining-water-propulsion.html)<br>
 [Asteroid velocities](http://www.permanent.com/asteroid-mining.html)<br>
+[Non-destructive soil testing using x-ray computed tomography](http://scholarworks.montana.edu/xmlui/handle/1/1955)
