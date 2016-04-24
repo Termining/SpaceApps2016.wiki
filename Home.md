@@ -13,3 +13,4 @@ ETHERPAD - https://v.etherpad.org/p/Phovos
 [99942 Apophis Mission Paper](http://ac.els-cdn.com/S0094576512004687/1-s2.0-S0094576512004687-main.pdf?_tid=4d26b48e-0a07-11e6-a430-00000aacb35e&acdnat=1461493895_058284dbe7328cf7638d0726af83f891)<br>
 [Water Asteroid Mining](http://www.space.com/30582-asteroid-mining-water-propulsion.html)<br>
 [General Asteroid Mining Very Useful Information](http://www.permanent.com/asteroid-mining.html)<br>
+[Zero gravity matters](http://www.sciencealert.com/watch-wtf-is-going-on-with-this-object-spinning-in-zero-gravity)<br>
