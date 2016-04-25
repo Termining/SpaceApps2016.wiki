@@ -7,3 +7,5 @@ Different mining procedures may be followed considering the material we want to 
 
 It is of importance to note that asteroidal rather than lunar metal mining is advantageous because metals are more easily accessible as well as purer (asteroids are less solid, have great porosity).
 It should also be noted that a canopy should be used so as to prevent debris from littering the asteroid belt and causing damage to our crafts and bots as well.
+
+What "Termining" team proposes is a hollow drill that pushes rocks into a "bag" as tunneling gets deeper.
